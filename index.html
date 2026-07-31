@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Strategy Agent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanlines"></div>
+<div class="wrap">
+
+  <header>
+    <div>
+      <div class="brand">Prototype // Case Study Demo</div>
+      <h1>AI Strategy Agent</h1>
+    </div>
+    <div class="status"><span class="dot"></span>SYSTEM READY</div>
+  </header>
+
+  <div class="panel">
+    <div class="panel-label">Mission Input</div>
+
+    <label for="missionDesc">Mission Scenario Description</label>
+    <textarea id="missionDesc" placeholder="e.g. Secure a supply convoy moving through hilly terrain with limited visibility, avoiding hostile checkpoints along the primary route.">Secure a supply convoy moving through hilly terrain with limited visibility, avoiding hostile checkpoints along the primary route.</textarea>
+
+    <div class="row3">
+      <div>
+        <label for="missionType">Mission Type</label>
+        <select id="missionType">
+          <option>Recon</option>
+          <option>Rescue</option>
+          <option>Logistics</option>
+          <option>Combined Ops</option>
+        </select>
+      </div>
+      <div>
+        <label for="terrainType">Terrain</label>
+        <select id="terrainType">
+          <option>Urban</option>
+          <option>Forest</option>
+          <option>Desert</option>
+          <option selected>Hilly</option>
+          <option>Maritime</option>
+        </select>
+      </div>
+      <div>
+        <label for="priority">Priority</label>
+        <select id="priority">
+          <option>Speed</option>
+          <option>Stealth</option>
+          <option>Safety</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="generate" id="generateBtn">Generate Strategy</button>
+    <div class="ref-line">Reference simulator context: <a href="https://www.youtube.com/watch?v=DkUScLYcJO8&list=PLb-J3puvbh8A&index=6" target="_blank" rel="noopener">mission simulator video</a></div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-label">Agent Output</div>
+    <div id="outputArea">
+      <div class="empty-state">No analysis generated yet. Fill in the mission scenario above and click "Generate Strategy".</div>
+    </div>
+  </div>
+
+  <footer>AI STRATEGY AGENT · PROTOTYPE BUILD · FOR DEMONSTRATION PURPOSES ONLY</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
